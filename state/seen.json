@@ -1,7 +1,13 @@
 {
   "baseline_date": "2026-10-15",
   "last_success_date": "2026-12-18",
-  "pending": [],
+  "pending": [
+    {
+      "handle": "oud-for-greatness-neo-initio-unisex-edp",
+      "id": "8653600096319",
+      "title": "Oud for Greatness Neo Initio Unisex EDP"
+    }
+  ],
   "seen": [
     "10006832705",
     "10012594817",
@@ -2200,6 +2206,7 @@
     "8579159425087",
     "8627753680959",
     "8649740582975",
+    "8653600096319",
     "8941625537",
     "8941628353",
     "8994706369",
