@@ -1,7 +1,23 @@
 {
   "baseline_date": "2026-10-15",
   "last_success_date": "2026-12-19",
-  "pending": [],
+  "pending": [
+    {
+      "handle": "pas-ce-soir-extrait-de-parfum-bdk-parfums-for-women",
+      "id": "8659141328959",
+      "title": "Pas ce Soir Extrait de Parfum BDK Parfums Unisex"
+    },
+    {
+      "handle": "coach-gold-gift-set-3oz-edp-25oz-edp-33oz-body-lotion",
+      "id": "8658947145791",
+      "title": "Coach Gold Gift Set 3oz EDP & .25oz EDP & 3.3oz Body Lotion"
+    },
+    {
+      "handle": "acqua-di-parma-fico-di-amalfi-la-riserva-unisex-edp",
+      "id": "8658852741183",
+      "title": "Acqua di Parma Fico di Amalfi La Riserva Unisex EDP"
+    }
+  ],
   "seen": [
     "10006832705",
     "10012594817",
@@ -2201,6 +2217,9 @@
     "8627753680959",
     "8649740582975",
     "8653600096319",
+    "8658852741183",
+    "8658947145791",
+    "8659141328959",
     "8941625537",
     "8941628353",
     "8994706369",
