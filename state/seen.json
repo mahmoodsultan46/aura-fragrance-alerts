@@ -1,7 +1,18 @@
 {
   "baseline_date": "2026-10-15",
   "last_success_date": "2026-12-21",
-  "pending": [],
+  "pending": [
+    {
+      "handle": "narciso-rodriguez-for-her-intense-edp",
+      "id": "8664749342783",
+      "title": "Narciso Rodriguez for Her Intense EDP"
+    },
+    {
+      "handle": "tales-of-amber-by-goldfield-banks-unisex-edp",
+      "id": "8664715132991",
+      "title": "Tales of Amber by Goldfield & Banks Unisex EDP"
+    }
+  ],
   "seen": [
     "10006832705",
     "10012594817",
@@ -2208,6 +2219,8 @@
     "8664563974207",
     "8664648122431",
     "8664682987583",
+    "8664715132991",
+    "8664749342783",
     "8941625537",
     "8941628353",
     "8994706369",
