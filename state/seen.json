@@ -1,7 +1,28 @@
 {
   "baseline_date": "2026-10-15",
   "last_success_date": "2026-12-21",
-  "pending": [],
+  "pending": [
+    {
+      "handle": "rose-magnitude-by-goldfield-banks-unisex-edp",
+      "id": "8664682987583",
+      "title": "Rose Magnitude by Goldfield & Banks Unisex EDP"
+    },
+    {
+      "handle": "celeste-by-giardini-di-toscana-unisex-edp",
+      "id": "8664648122431",
+      "title": "Celeste by Giardini Di Toscana Unisex EDP"
+    },
+    {
+      "handle": "invictus-victory-elixir-set-34oz-edp-34oz-shampoo",
+      "id": "8664563974207",
+      "title": "Invictus Victory Elixir Set 3.4oz EDP & 3.4oz Shampoo"
+    },
+    {
+      "handle": "mystic-bliss-goldfield-banks-unisex-edp",
+      "id": "8664527437887",
+      "title": "Mystic Bliss Goldfield & Banks Unisex EDP"
+    }
+  ],
   "seen": [
     "10006832705",
     "10012594817",
@@ -2204,6 +2225,10 @@
     "8658852741183",
     "8658947145791",
     "8659141328959",
+    "8664527437887",
+    "8664563974207",
+    "8664648122431",
+    "8664682987583",
     "8941625537",
     "8941628353",
     "8994706369",
