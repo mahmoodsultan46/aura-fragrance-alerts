@@ -1,7 +1,13 @@
 {
   "baseline_date": "2026-10-15",
-  "last_success_date": "2026-12-21",
-  "pending": [],
+  "last_success_date": "2026-12-22",
+  "pending": [
+    {
+      "handle": "rouge-smoking-extrait-de-parfum-bdk-parfums-unisex",
+      "id": "8671395971135",
+      "title": "Rouge Smoking Extrait de Parfum BDK Parfums Unisex"
+    }
+  ],
   "seen": [
     "10006832705",
     "10012594817",
@@ -2210,6 +2216,7 @@
     "8664682987583",
     "8664715132991",
     "8664749342783",
+    "8671395971135",
     "8941625537",
     "8941628353",
     "8994706369",
