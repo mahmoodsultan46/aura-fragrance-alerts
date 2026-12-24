@@ -1,7 +1,23 @@
 {
   "baseline_date": "2026-10-15",
   "last_success_date": "2026-12-24",
-  "pending": [],
+  "pending": [
+    {
+      "handle": "trench-yves-saint-laurent-edp-unisex",
+      "id": "8682503700543",
+      "title": "Trench Yves Saint Laurent EDP Unisex"
+    },
+    {
+      "handle": "capeline-yves-saint-laurent-edp-unisex",
+      "id": "8681967648831",
+      "title": "Capeline Yves Saint Laurent EDP Unisex"
+    },
+    {
+      "handle": "cuir-sublime-oud-yves-saint-laurent-edp-unisex",
+      "id": "8681952641087",
+      "title": "Cuir Sublime Oud Yves Saint Laurent EDP Unisex"
+    }
+  ],
   "seen": [
     "10006832705",
     "10012594817",
@@ -2219,6 +2235,9 @@
     "8677158420543",
     "8677208457279",
     "8677269733439",
+    "8681952641087",
+    "8681967648831",
+    "8682503700543",
     "8941625537",
     "8941628353",
     "8994706369",
